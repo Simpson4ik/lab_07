@@ -99,6 +99,9 @@
 
 #skiplink a 
 {
+	/* dark plate + white text: 16:1 instead of 2.72:1 for the inherited theme coral */
+	color:#ffffff;
+	background-color:#1f1f1f;
 	position:absolute;
 	left:-10000px;
 	top:auto;
@@ -109,6 +112,8 @@
 
 #skiplink a:focus 
 {
+	display:inline-block;
+	padding:.5rem 1rem;
 	position:static;
 	width:auto;
 	height:auto;
