@@ -14,6 +14,8 @@
     <a href="#content">Skip to main content</a>
 </div>
 
+<!-- HEADER: top bar + brand + main navigation -->
+<header>
 <div class="navbar navbar-topbar navbar-expand-xl navbar-light bg-light">
     <div class="container">
         <!-- Promo -->
@@ -33,7 +35,7 @@
         </a>
 
         <!-- Collapse -->
-        <div class="collapse navbar-collapse" id="navbarCollapse">
+        <nav class="collapse navbar-collapse" id="navbarCollapse" aria-label="Main">
             <!-- Nav -->
             <ul class="navbar-nav mx-auto">
                 <li class="nav-item dropdown">
@@ -86,12 +88,16 @@
                     </a>
                 </li>
             </ul>
-        </div>
+        </nav>
     </div>
 </div>
+</header>
+
+<!-- MAIN CONTENT: target of the skip link -->
+<main id="content">
 
 <!-- PROMO -->
-<div class="py-3 bg-dark bg-pattern mb-4 promo" id="content">
+<div class="py-3 bg-dark bg-pattern mb-4 promo">
     <div class="container">
         <div class="row">
             <div class="col-12">
@@ -1157,8 +1163,10 @@
     </div>
 </div>
 
+</main>
+
 <!-- FOOTER -->
-<div class="bg-dark bg-cover footer">
+<footer class="bg-dark bg-cover footer">
     <div class="py-12 border-bottom border-gray-700">
         <div class="container">
             <div class="row justify-content-center">
@@ -1260,6 +1268,6 @@
                 </div>
             </div>
         </div>
-    </div>
+</footer>
 </body>
 </html>
