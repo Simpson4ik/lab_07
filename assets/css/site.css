@@ -180,3 +180,37 @@ input:focus, select:focus
 {
 	border:2px solid red !important;
 }
+
+/* WCAG 2.1 AA colour contrast (1.4.3): the theme coral #ff6f61 gives only 2.72:1
+   on white. #cc3f33 keeps the brand hue and gives 4.85:1 both as text on white
+   and as a background behind white text. */
+.text-primary
+{
+	color:#cc3f33 !important;
+}
+
+.nav-link.active,
+.nav-link.active:hover,
+.nav-link.active:focus
+{
+	color:#cc3f33;
+}
+
+.nav-link.active::before
+{
+	border-top-color:#cc3f33;
+}
+
+.card-circle
+{
+	background-color:#cc3f33;
+}
+
+/* Likes/comments counters over brand photos: a 40% overlay is not enough on light
+   photos (white text drops to ~2.5:1). A dark plate keeps it above 10:1. */
+.card-img-overlay p
+{
+	padding:.25rem .5rem;
+	border-radius:.25rem;
+	background-color:rgba(31,31,31,.85);
+}
